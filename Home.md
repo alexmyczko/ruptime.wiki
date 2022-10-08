@@ -15,3 +15,9 @@ waiting for the package to pass NEW queue
 
 - macOS
 create a homebrew recipe
+
+Features
+- add down details, since as the original
+- history data with graphs
+- web interface (framework7)
+- allow sleep/.zZ state besides up or down
