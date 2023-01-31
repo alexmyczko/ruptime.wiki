@@ -8,7 +8,7 @@ remote gps positon incl. altitude
 - rwol
 automatic power saving (pm-suspend) with function to wakeonlan by name
 
-- rdebootstrap
+- rdebootstrap rbootstrap rinstall
 https://wiki.debian.org/Debootstrap
 
 Installation
