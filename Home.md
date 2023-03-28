@@ -14,7 +14,10 @@ https://wiki.debian.org/Debootstrap
 Installation
 
 - Debian / Ubuntu
-waiting for the package to pass NEW queue
+waiting for the package to pass NEW queue (needs ACL)
+
+- non Debian based Linux
+builtin installer for easy distribution
 
 - macOS
 create a homebrew recipe
