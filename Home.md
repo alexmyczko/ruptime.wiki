@@ -35,5 +35,11 @@ notify-send -i ruptime "Hosts down $(ruptime|grep down$|wc -l)/$(ruptime|grep -v
 
 https://code-maven.com/display-notification-from-the-mac-command-line
 
+Notifications on
+- new host
+- host down
+- rnet changes
+- runame changes
+
 Web interface
 without framework7
