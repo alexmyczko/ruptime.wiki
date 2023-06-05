@@ -28,10 +28,12 @@ Features
 - web interface (framework7)
 - allow sleep/.zZ state besides up or down
 
-Some sort of notification system
+Some sort of notification system (libnotify-bin)
 ```
 notify-send -i ruptime "Hosts down $(ruptime|grep down$|wc -l)/$(ruptime|grep -v down$|wc -l)"
 ```
+
+https://code-maven.com/display-notification-from-the-mac-command-line
 
 Web interface
 without framework7
