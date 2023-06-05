@@ -29,7 +29,9 @@ Features
 - allow sleep/.zZ state besides up or down
 
 Some sort of notification system
+```
 notify-send -i ruptime "Hosts down $(ruptime|grep down$|wc -l)/$(ruptime|grep -v down$|wc -l)"
+```
 
 Web interface
 without framework7
