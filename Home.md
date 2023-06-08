@@ -11,6 +11,8 @@ automatic power saving (pm-suspend) with function to wakeonlan by name
 - rdebootstrap rbootstrap rinstall rclone
 https://wiki.debian.org/Debootstrap
 
+- https://wiki.debian.org/DebianInstaller/Preseed/EditIso
+
 Installation
 
 - Debian / Ubuntu
