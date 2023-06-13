@@ -35,6 +35,10 @@ Some sort of notification system (libnotify-bin)
 notify-send -i ruptime "Hosts down $(ruptime|grep down$|wc -l)/$(ruptime|grep -v down$|wc -l)"
 ```
 
+Network tee
+
+https://unix.stackexchange.com/questions/595457/what-is-a-tee-equivalent-for-network-packets
+
 https://code-maven.com/display-notification-from-the-mac-command-line
 
 Notifications on
